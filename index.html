@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual Financeiro — Faça 5 Milhões</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #f4f4f4; color: #333; line-height: 1.6; }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1080&w=1920') 
+                  no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      padding: 20px;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+      color: #FFD700;
+    }
+    .hero p { font-size: 1.3em; margin-bottom: 30px; }
+    .btn {
+      background: #FF0000;
+      color: white;
+      padding: 15px 40px;
+      border-radius: 8px;
+      font-size: 1.3em;
+      font-weight: bold;
+      text-decoration: none;
+      animation: pulse 1.5s infinite;
+      transition: 0.3s ease;
+      box-shadow: 0 0 15px rgba(255,0,0,0.6);
+    }
+    .btn:hover { background: #cc0000; }
+    @keyframes pulse { 0% {transform:scale(1);} 50%{transform:scale(1.1);} 100%{transform:scale(1);} }
+
+    /* Sections */
+    section { padding: 60px 20px; text-align: center; }
+    section h2 { font-size: 2em; margin-bottom: 20px; color: #111; }
+
+    .benefits {
+      display: flex; flex-wrap: wrap; gap: 20px;
+      justify-content: center; max-width: 1100px; margin: auto;
+    }
+    .benefit {
+      flex: 1 1 300px;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .benefit:hover { transform: translateY(-5px); }
+
+    .testimonials {
+      background: url('https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=1080&w=1920') 
+                  no-repeat center center/cover;
+      color: white;
+      position: relative;
+    }
+    .testimonials::after {
+      content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+    }
+    .testimonials .content { position: relative; z-index: 2; max-width: 1000px; margin: auto; }
+
+    .testimonial {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      margin: 15px;
+      border-radius: 10px;
+      font-style: italic;
+    }
+
+    .faq { background: #f9f9f9; }
+    .faq p { max-width: 800px; margin: 10px auto; }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>FAÇA 5 MILHÕES DE KWANZAS NA INTERNET COM APENAS 3.500 KZ!!!</h1>
+      <p>Descubra o passo a passo para transformar seu investimento em resultados extraordinários.</p>
+      <a href="https://pay.kuenha.com/001ab1bf-e72a-4268-856c-9b21c058a583" class="btn">🔥 COMPRE AGORA 🔥</a>
+    </div>
+  </div>
+
+  <!-- VSL -->
+  <section>
+    <h2>Assista e Descubra o Poder do Marketing Digital</h2>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/2U4ZGLA8vSk" 
+            title="Vantagens do Marketing Digital" frameborder="0" allowfullscreen></iframe>
+  </section>
+
+  <!-- Benefícios -->
+  <section>
+    <h2>O que você vai aprender</h2>
+    <div class="benefits">
+      <div class="benefit">📈 Como iniciar seu negócio digital do zero</div>
+      <div class="benefit">💰 Estratégias para multiplicar seu investimento</div>
+      <div class="benefit">⚡ Ferramentas para acelerar resultados</div>
+      <div class="benefit">🌍 Como vender online para qualquer lugar</div>
+    </div>
+  </section>
+
+  <!-- Prova Social -->
+  <section class="testimonials">
+    <div class="content">
+      <h2>Depoimentos de quem já aplicou</h2>
+      <div class="testimonial">“Em apenas 2 meses consegui dobrar minha renda seguindo o manual!” – João M.</div>
+      <div class="testimonial">“Investi 3.500 kz e hoje ganho mais de 500k kz por mês online.” – Carla S.</div>
+      <div class="testimonial">“Simples, prático e direto ao ponto. Recomendo a todos.” – Pedro A.</div>
+    </div>
+  </section>
+
+  <!-- Garantia -->
+  <section>
+    <h2>Garantia Incondicional</h2>
+    <p>Se você aplicar as estratégias e não tiver resultados em até 30 dias, devolvemos seu dinheiro. Risco ZERO!</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2>Perguntas Frequentes</h2>
+    <p><b>Preciso de experiência?</b> Não, o manual é para iniciantes e avançados.</p>
+    <p><b>Funciona em Angola?</b> Sim, totalmente adaptado à realidade local.</p>
+    <p><b>Quanto tempo demora para ter resultados?</b> Alguns alunos viram resultados em semanas.</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Manual Financeiro. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
